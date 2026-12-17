@@ -286,6 +286,29 @@ main {
     isolation: isolate;
 }
 
+/* IMAGEM PRINCIPAL */
+
+.food-image {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 520px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.food-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Responsivade */
+
 @media (max-width: 1200px) {
 
     header {
@@ -342,4 +365,57 @@ main {
     .card-text h3 {
         font-size: 11px;
     }
+
+    .hero-right {
+    flex: 1;
+    min-height: 550px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    .food-image {
+        max-width: 430px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .hero-left {
+        width: 100%;
+        flex: none;
+    }
+
+    .hero-right {
+        width: 100%;
+        min-height: 450px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .food-image {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .food-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .background-shape {
+        height: 55%;
+        width: auto;
+        top: auto;
+        bottom: 0;
+        right: 0;
+    }
+
 }
