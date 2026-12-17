@@ -286,3 +286,60 @@ main {
     isolation: isolate;
 }
 
+@media (max-width: 1200px) {
+
+    header {
+        padding: 30px 40px;
+    }
+
+    .nav-bar {
+        gap: 25px;
+    }
+
+    main {
+        padding: 0 40px 40px;
+    }
+
+    .hero {
+        gap: 25px;
+    }
+
+    .hero-left {
+        flex: 0 0 50%;
+    }
+
+    .hero-text h1 {
+        font-size: 70px;
+    }
+
+    .hero-text span {
+        font-size: 38px;
+    }
+
+    .hero-text p {
+        font-size: 28px;
+    }
+
+    .hero-text button {
+        width: 100%;
+        max-width: 421px;
+    }
+
+    .card {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .card img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .card-text h3 {
+        font-size: 18px;
+    }
+
+    .card-text h3 {
+        font-size: 11px;
+    }
+}
